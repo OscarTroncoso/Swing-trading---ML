@@ -3,7 +3,7 @@
     "trades": 15,
     "stoppedTrades": 2,
     "avgMFER": 0.6698666666666665,
-    "avgMAER": 0.5236666666666667,
+    "avgMAER": 0.53,
     "medianWinnerCaptureRatio": 0.375,
     "falseStopRate_3dPct": 0.0,
     "returnToEntryAfterStop_3dPct": 0.0,
