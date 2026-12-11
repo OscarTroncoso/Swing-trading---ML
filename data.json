@@ -1,31 +1,31 @@
 {
   "modelVersion": "3.2.0",
   "modelName": "Trend + Structural Risk Engine",
-  "lastUpdate": "2026-12-10 10:41:23 UTC",
+  "lastUpdate": "2026-12-11 11:43:24 UTC",
   "pair": "EUR/USD",
   "accountCurrency": "EUR",
   "liveMode": "V3_2_CURRENT_ONLY",
   "backtestWindow": {
     "start": "2026-01-01",
-    "end": "2026-12-09"
+    "end": "2026-12-10"
   },
   "warmup": {
     "historyAvailableFrom": "2016-12-12",
     "preEvaluationHistoryUsedOnlyForIndicators": true
   },
-  "date": "2026-12-09 00:00:00+00:00",
-  "currentPrice": 1.086602,
-  "rsi": 33.57,
-  "sma50": 1.110028,
-  "ema50": 1.109104,
-  "ema200": 1.136903,
-  "ema50Slope": -0.009332,
-  "macdHist": 2.4e-06,
-  "atr": 0.0065856,
-  "adx": 44.36,
-  "plusDI": 9.06,
-  "minusDI": 24.78,
-  "rv20": 0.04586,
+  "date": "2026-12-10 00:00:00+00:00",
+  "currentPrice": 1.089206,
+  "rsi": 38.09,
+  "sma50": 1.109158,
+  "ema50": 1.108323,
+  "ema200": 1.136428,
+  "ema50Slope": -0.009246,
+  "macdHist": 0.0004732,
+  "atr": 0.0068918,
+  "adx": 45.26,
+  "plusDI": 8.04,
+  "minusDI": 29.27,
+  "rv20": 0.04343,
   "volatilityRegime": "NORMAL",
   "trendScore": 5,
   "trendScoreMax": 5,
@@ -108,26 +108,26 @@
   "backtest": {
     "accountCurrency": "EUR",
     "initialCapitalEUR": 10000.0,
-    "finalCapitalEUR": 9977.04,
-    "totalReturn": -0.2296,
+    "finalCapitalEUR": 9967.5,
+    "totalReturn": -0.325,
     "winRate": 40.0,
     "maxDrawdown": 1.223,
-    "profitFactor": 0.8995,
+    "profitFactor": 0.8634,
     "totalTrades": 15,
-    "sharpe": -0.1384,
-    "sortino": -0.1366,
-    "avgTradeEUR": -1.53,
-    "exposurePct": 34.43,
+    "sharpe": -0.1986,
+    "sortino": -0.198,
+    "avgTradeEUR": -2.17,
+    "exposurePct": 34.69,
     "avgLeverage": 0.502,
     "maxLeverageUsed": 0.81,
     "leveragedTrades": 0,
-    "expectancyR": -0.024,
-    "avgMFER": 0.67,
+    "expectancyR": -0.034,
+    "avgMFER": 0.674,
     "avgMAER": 0.53,
     "medianWinnerCaptureRatio": 0.375,
     "stoppedTrades": 2,
     "takeProfitTrades": 1,
-    "timeExitTrades": 11,
+    "timeExitTrades": 12,
     "rejectedTrendSignals": 24,
     "rejectedWideStops": 45,
     "rejectedSize": 0
@@ -570,10 +570,10 @@
     {
       "signalDate": "2026-12-02 00:00:00+00:00",
       "entry": "2026-12-03 00:00:00+00:00",
-      "exit": "2026-12-09 00:00:00+00:00",
+      "exit": "2026-12-10 00:00:00+00:00",
       "side": "SHORT",
       "entryPrice": 1.084208,
-      "exitPrice": 1.086652,
+      "exitPrice": 1.089256,
       "stopLoss": 1.101652,
       "finalStop": 1.101652,
       "takeProfit": 1.056296,
@@ -584,12 +584,12 @@
       "usesLeverage": false,
       "appliedRiskPct": 0.647,
       "initialRiskEUR": 63.52,
-      "profitEUR": -9.0,
-      "rMultiple": -0.142,
-      "mfeR": 0.29,
+      "profitEUR": -18.54,
+      "rMultiple": -0.292,
+      "mfeR": 0.346,
       "maeR": 0.3,
       "captureRatio": null,
-      "reason": "EOD",
+      "reason": "TIME",
       "trendScore": 5,
       "trendRegime": "STRONG_TREND",
       "volatilityRegime": "HIGH",
@@ -601,7 +601,6 @@
   ],
   "chart": {
     "dates": [
-      "2026-02-05",
       "2026-02-06",
       "2026-02-09",
       "2026-02-10",
@@ -820,10 +819,10 @@
       "2026-12-04",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "prices": [
-      1.180164,
       1.177787,
       1.182578,
       1.190405,
@@ -1042,10 +1041,10 @@
       1.081315,
       1.082157,
       1.087146,
-      1.086602
+      1.086602,
+      1.089206
     ],
     "ema50": [
-      1.173563,
       1.173728,
       1.174076,
       1.174716,
@@ -1264,10 +1263,10 @@
       1.112131,
       1.110956,
       1.110022,
-      1.109104
+      1.109104,
+      1.108323
     ],
     "ema200": [
-      1.154179,
       1.154413,
       1.154694,
       1.155049,
@@ -1486,10 +1485,10 @@
       1.138474,
       1.137914,
       1.137408,
-      1.136903
+      1.136903,
+      1.136428
     ],
     "sma50": [
-      1.172169,
       1.172595,
       1.173042,
       1.173651,
@@ -1708,10 +1707,10 @@
       1.113093,
       1.11198,
       1.110978,
-      1.110028
+      1.110028,
+      1.109158
     ],
     "upperBand": [
-      1.20153,
       1.201686,
       1.201912,
       1.203138,
@@ -1930,10 +1929,10 @@
       1.119789,
       1.118015,
       1.113204,
-      1.109082
+      1.109082,
+      1.106372
     ],
     "lowerBand": [
-      1.150747,
       1.151791,
       1.153586,
       1.15473,
@@ -2152,7 +2151,8 @@
       1.077789,
       1.076306,
       1.077607,
-      1.0787
+      1.0787,
+      1.079378
     ]
   }
 }

@@ -2,7 +2,7 @@
   "summary": {
     "trades": 15,
     "stoppedTrades": 2,
-    "avgMFER": 0.6698666666666665,
+    "avgMFER": 0.6736,
     "avgMAER": 0.53,
     "medianWinnerCaptureRatio": 0.375,
     "falseStopRate_3dPct": 0.0,
