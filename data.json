@@ -1,36 +1,36 @@
 {
   "modelVersion": "3.2.0",
   "modelName": "Trend + Structural Risk Engine",
-  "lastUpdate": "2026-12-11 11:43:24 UTC",
+  "lastUpdate": "2026-12-12 11:56:22 UTC",
   "pair": "EUR/USD",
   "accountCurrency": "EUR",
   "liveMode": "V3_2_CURRENT_ONLY",
   "backtestWindow": {
     "start": "2026-01-01",
-    "end": "2026-12-10"
+    "end": "2026-12-11"
   },
   "warmup": {
     "historyAvailableFrom": "2016-12-12",
     "preEvaluationHistoryUsedOnlyForIndicators": true
   },
-  "date": "2026-12-10 00:00:00+00:00",
-  "currentPrice": 1.089206,
-  "rsi": 38.09,
-  "sma50": 1.109158,
-  "ema50": 1.108323,
-  "ema200": 1.136428,
-  "ema50Slope": -0.009246,
-  "macdHist": 0.0004732,
-  "atr": 0.0068918,
-  "adx": 45.26,
-  "plusDI": 8.04,
-  "minusDI": 29.27,
-  "rv20": 0.04343,
-  "volatilityRegime": "NORMAL",
+  "date": "2026-12-11 00:00:00+00:00",
+  "currentPrice": 1.076195,
+  "rsi": 27.88,
+  "sma50": 1.108182,
+  "ema50": 1.107063,
+  "ema200": 1.135829,
+  "ema50Slope": -0.009628,
+  "macdHist": -1.26e-05,
+  "atr": 0.0073082,
+  "adx": 46.24,
+  "plusDI": 7.04,
+  "minusDI": 27.28,
+  "rv20": 0.05705,
+  "volatilityRegime": "HIGH",
   "trendScore": 5,
   "trendScoreMax": 5,
   "trendRegime": "STRONG_TREND",
-  "marketBias": "BEARISH",
+  "marketBias": "BULLISH",
   "trendComponents": {
     "priceVsEMA200": true,
     "EMA50VsEMA200": true,
@@ -38,14 +38,74 @@
     "DMI": true,
     "ADX": true
   },
-  "candidateSignal": "NONE",
-  "signal": "NEUTRAL (WAIT)",
-  "signalReason": "NO_TECHNICAL_CANDIDATE",
-  "stopLoss": null,
-  "takeProfit": null,
+  "candidateSignal": "SELL (SHORT)",
+  "signal": "SELL (SHORT)",
+  "signalReason": "ACCEPT",
+  "stopLoss": 1.0905394420498746,
+  "takeProfit": 1.0532426571092386,
   "levelsAreIndicative": true,
   "execution": "Signal at close; final size/SL/TP recalculated at following daily open with signal-bar risk inputs frozen.",
-  "positionPlan": null,
+  "positionPlan": {
+    "valid": true,
+    "rejectionReason": null,
+    "equityEUR": 9967.5,
+    "sizingMode": "adaptive_risk",
+    "baseRiskPct": 0.5,
+    "appliedRiskPct": 0.647,
+    "qualityMultiplier": 1.035,
+    "maxLeverage": 1.5,
+    "desiredUnits": 4884.93,
+    "desiredLeverage": 0.49,
+    "leverageCapHit": false,
+    "recommended": {
+      "name": "risk_target",
+      "units": 4000.0,
+      "lots": 0.04,
+      "notionalEUR": 4000.0,
+      "leverage": 0.401,
+      "usesLeverage": false,
+      "riskAtStopEUR": 52.8,
+      "riskAtStopPct": 0.53,
+      "targetGainEUR": 86.97,
+      "rewardRisk": 1.647
+    },
+    "noLeverageAlternative": {
+      "name": "no_leverage",
+      "units": 4000.0,
+      "lots": 0.04,
+      "notionalEUR": 4000.0,
+      "leverage": 0.401,
+      "usesLeverage": false,
+      "riskAtStopEUR": 52.8,
+      "riskAtStopPct": 0.53,
+      "targetGainEUR": 86.97,
+      "rewardRisk": 1.647
+    },
+    "selection": "RISK_TARGET_NO_LEVERAGE",
+    "trend": {
+      "score": 5,
+      "maxScore": 5,
+      "accepted": true,
+      "regime": "STRONG_TREND",
+      "volatilityRegime": "HIGH",
+      "components": {
+        "priceVsEMA200": true,
+        "EMA50VsEMA200": true,
+        "EMA50Slope": true,
+        "DMI": true,
+        "ADX": true
+      }
+    },
+    "stopLoss": 1.0905394420498746,
+    "takeProfit": 1.0532426571092386,
+    "stopDistance": 0.014344917284859982,
+    "stopDistanceATR": 1.9628428913161613,
+    "stopATRMultiplier": 1.75,
+    "stopSource": "STRUCTURE",
+    "targetRR": 1.6,
+    "levelsIndicativeUntilNextOpen": true,
+    "mlProbability": null
+  },
   "parameters": {
     "initial_capital_eur": 10000.0,
     "sizing_mode": "adaptive_risk",
@@ -114,10 +174,10 @@
     "maxDrawdown": 1.223,
     "profitFactor": 0.8634,
     "totalTrades": 15,
-    "sharpe": -0.1986,
-    "sortino": -0.198,
+    "sharpe": -0.1982,
+    "sortino": -0.1972,
     "avgTradeEUR": -2.17,
-    "exposurePct": 34.69,
+    "exposurePct": 34.55,
     "avgLeverage": 0.502,
     "maxLeverageUsed": 0.81,
     "leveragedTrades": 0,
@@ -601,7 +661,6 @@
   ],
   "chart": {
     "dates": [
-      "2026-02-06",
       "2026-02-09",
       "2026-02-10",
       "2026-02-11",
@@ -820,10 +879,10 @@
       "2026-12-07",
       "2026-12-08",
       "2026-12-09",
-      "2026-12-10"
+      "2026-12-10",
+      "2026-12-11"
     ],
     "prices": [
-      1.177787,
       1.182578,
       1.190405,
       1.188962,
@@ -1042,10 +1101,10 @@
       1.082157,
       1.087146,
       1.086602,
-      1.089206
+      1.089206,
+      1.076195
     ],
     "ema50": [
-      1.173728,
       1.174076,
       1.174716,
       1.175275,
@@ -1264,10 +1323,10 @@
       1.110956,
       1.110022,
       1.109104,
-      1.108323
+      1.108323,
+      1.107063
     ],
     "ema200": [
-      1.154413,
       1.154694,
       1.155049,
       1.155386,
@@ -1486,10 +1545,10 @@
       1.137914,
       1.137408,
       1.136903,
-      1.136428
+      1.136428,
+      1.135829
     ],
     "sma50": [
-      1.172595,
       1.173042,
       1.173651,
       1.174227,
@@ -1708,10 +1767,10 @@
       1.11198,
       1.110978,
       1.110028,
-      1.109158
+      1.109158,
+      1.108182
     ],
     "upperBand": [
-      1.201686,
       1.201912,
       1.203138,
       1.203765,
@@ -1930,10 +1989,10 @@
       1.118015,
       1.113204,
       1.109082,
-      1.106372
+      1.106372,
+      1.105576
     ],
     "lowerBand": [
-      1.151791,
       1.153586,
       1.15473,
       1.156575,
@@ -2152,7 +2211,8 @@
       1.076306,
       1.077607,
       1.0787,
-      1.079378
+      1.079378,
+      1.077292
     ]
   }
 }
