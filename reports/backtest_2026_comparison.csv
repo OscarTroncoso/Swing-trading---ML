@@ -1,4 +1,4 @@
 model,accountCurrency,initialCapitalEUR,finalCapitalEUR,totalReturn,winRate,maxDrawdown,profitFactor,totalTrades,sharpe,sortino,avgTradeEUR,exposurePct,avgLeverage,maxLeverageUsed,leveragedTrades,expectancyR,avgMFER,avgMAER,medianWinnerCaptureRatio,stoppedTrades,takeProfitTrades,timeExitTrades,rejectedTrendSignals,rejectedWideStops,rejectedSize
-V3.1 benchmark / adaptive risk,EUR,10000.0,10426.38,4.2638,66.67,1.7783,2.3555,30,1.5169,2.0801,14.21,64.37,0.658,0.885,0,,,,,,,,,,
-V3.2 current / adaptive quality risk,EUR,10000.0,9967.53,-0.3247,43.75,1.223,0.8635,16,-0.1977,-0.1962,-2.03,34.82,0.502,0.81,0,-0.031,0.654,0.5,0.369,2.0,1.0,12.0,24.0,45.0,0.0
-V3.2 current / 1.0x fixed notional,EUR,10000.0,9900.18,-0.9982,43.75,2.2814,0.781,16,-0.3451,-0.3009,-6.24,34.82,0.916,1.0,0,-0.031,0.654,0.5,0.369,2.0,1.0,12.0,24.0,45.0,0.0
+V3.1 benchmark / adaptive risk,EUR,10000.0,10449.67,4.4967,66.67,1.7783,2.4296,30,1.5899,2.1815,14.99,64.52,0.658,0.885,0,,,,,,,,,,
+V3.2 current / adaptive quality risk,EUR,10000.0,9986.94,-0.1306,43.75,1.223,0.9451,16,-0.0738,-0.0737,-0.82,35.08,0.502,0.81,0,-0.011,0.662,0.5,0.381,2.0,1.0,12.0,24.0,45.0,0.0
+V3.2 current / 1.0x fixed notional,EUR,10000.0,9935.12,-0.6488,43.75,2.2814,0.8576,16,-0.2165,-0.1899,-4.05,35.08,0.916,1.0,0,-0.011,0.662,0.5,0.381,2.0,1.0,12.0,24.0,45.0,0.0
