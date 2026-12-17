@@ -1,31 +1,31 @@
 {
   "modelVersion": "3.2.0",
   "modelName": "Trend + Structural Risk Engine",
-  "lastUpdate": "2026-12-16 09:56:22 UTC",
+  "lastUpdate": "2026-12-17 02:42:05 UTC",
   "pair": "EUR/USD",
   "accountCurrency": "EUR",
   "liveMode": "V3_2_CURRENT_ONLY",
   "backtestWindow": {
     "start": "2026-01-01",
-    "end": "2026-12-15"
+    "end": "2026-12-16"
   },
   "warmup": {
-    "historyAvailableFrom": "2016-12-16",
+    "historyAvailableFrom": "2016-12-19",
     "preEvaluationHistoryUsedOnlyForIndicators": true
   },
-  "date": "2026-12-15 00:00:00+00:00",
-  "currentPrice": 1.074322,
-  "rsi": 28.66,
-  "sma50": 1.106295,
-  "ema50": 1.104703,
-  "ema200": 1.134652,
-  "ema50Slope": -0.009896,
-  "macdHist": -0.0003338,
-  "atr": 0.0070934,
-  "adx": 48.53,
-  "plusDI": 6.26,
-  "minusDI": 28.31,
-  "rv20": 0.05877,
+  "date": "2026-12-16 00:00:00+00:00",
+  "currentPrice": 1.075963,
+  "rsi": 31.19,
+  "sma50": 1.105308,
+  "ema50": 1.103576,
+  "ema200": 1.134068,
+  "ema50Slope": -0.009866,
+  "macdHist": -0.0002857,
+  "atr": 0.007245,
+  "adx": 49.97,
+  "plusDI": 5.69,
+  "minusDI": 30.6,
+  "rv20": 0.05947,
   "volatilityRegime": "HIGH",
   "trendScore": 5,
   "trendScoreMax": 5,
@@ -41,21 +41,21 @@
   "candidateSignal": "SELL (SHORT)",
   "signal": "SELL (SHORT)",
   "signalReason": "ACCEPT",
-  "stopLoss": 1.0905072222584817,
-  "takeProfit": 1.0484246761903233,
+  "stopLoss": 1.0905299545444642,
+  "takeProfit": 1.0526556156289426,
   "levelsAreIndicative": true,
   "execution": "Signal at close; final size/SL/TP recalculated at following daily open with signal-bar risk inputs frozen.",
   "positionPlan": {
     "valid": true,
     "rejectionReason": null,
-    "equityEUR": 9986.94,
+    "equityEUR": 9979.28,
     "sizingMode": "adaptive_risk",
     "baseRiskPct": 0.5,
     "appliedRiskPct": 0.647,
     "qualityMultiplier": 1.035,
     "maxLeverage": 1.5,
-    "desiredUnits": 4339.43,
-    "desiredLeverage": 0.435,
+    "desiredUnits": 4816.34,
+    "desiredLeverage": 0.483,
     "leverageCapHit": false,
     "recommended": {
       "name": "risk_target",
@@ -64,10 +64,10 @@
       "notionalEUR": 4000.0,
       "leverage": 0.401,
       "usesLeverage": false,
-      "riskAtStopEUR": 59.55,
-      "riskAtStopPct": 0.596,
-      "targetGainEUR": 98.61,
-      "rewardRisk": 1.656
+      "riskAtStopEUR": 53.61,
+      "riskAtStopPct": 0.537,
+      "targetGainEUR": 88.37,
+      "rewardRisk": 1.648
     },
     "noLeverageAlternative": {
       "name": "no_leverage",
@@ -76,10 +76,10 @@
       "notionalEUR": 4000.0,
       "leverage": 0.401,
       "usesLeverage": false,
-      "riskAtStopEUR": 59.55,
-      "riskAtStopPct": 0.596,
-      "targetGainEUR": 98.61,
-      "rewardRisk": 1.656
+      "riskAtStopEUR": 53.61,
+      "riskAtStopPct": 0.537,
+      "targetGainEUR": 88.37,
+      "rewardRisk": 1.648
     },
     "selection": "RISK_TARGET_NO_LEVERAGE",
     "trend": {
@@ -96,10 +96,10 @@
         "ADX": true
       }
     },
-    "stopLoss": 1.0905072222584817,
-    "takeProfit": 1.0484246761903233,
-    "stopDistance": 0.01618559464159941,
-    "stopDistanceATR": 2.2817705771782752,
+    "stopLoss": 1.0905299545444642,
+    "takeProfit": 1.0526556156289426,
+    "stopDistance": 0.014567053429046739,
+    "stopDistanceATR": 2.0106395431404684,
     "stopATRMultiplier": 1.75,
     "stopSource": "STRUCTURE",
     "targetRR": 1.6,
@@ -168,23 +168,23 @@
   "backtest": {
     "accountCurrency": "EUR",
     "initialCapitalEUR": 10000.0,
-    "finalCapitalEUR": 9986.94,
-    "totalReturn": -0.1306,
+    "finalCapitalEUR": 9979.28,
+    "totalReturn": -0.2072,
     "winRate": 43.75,
     "maxDrawdown": 1.223,
-    "profitFactor": 0.9451,
+    "profitFactor": 0.9129,
     "totalTrades": 16,
-    "sharpe": -0.0738,
-    "sortino": -0.0737,
-    "avgTradeEUR": -0.82,
-    "exposurePct": 35.08,
+    "sharpe": -0.1214,
+    "sortino": -0.1223,
+    "avgTradeEUR": -1.29,
+    "exposurePct": 35.34,
     "avgLeverage": 0.502,
     "maxLeverageUsed": 0.81,
     "leveragedTrades": 0,
-    "expectancyR": -0.011,
-    "avgMFER": 0.662,
+    "expectancyR": -0.019,
+    "avgMFER": 0.686,
     "avgMAER": 0.5,
-    "medianWinnerCaptureRatio": 0.381,
+    "medianWinnerCaptureRatio": 0.369,
     "stoppedTrades": 2,
     "takeProfitTrades": 1,
     "timeExitTrades": 12,
@@ -661,10 +661,10 @@
     {
       "signalDate": "2026-12-11 00:00:00+00:00",
       "entry": "2026-12-14 00:00:00+00:00",
-      "exit": "2026-12-15 00:00:00+00:00",
+      "exit": "2026-12-16 00:00:00+00:00",
       "side": "SHORT",
       "entryPrice": 1.078547,
-      "exitPrice": 1.074372,
+      "exitPrice": 1.076013,
       "stopLoss": 1.091337,
       "finalStop": 1.091337,
       "takeProfit": 1.058084,
@@ -675,11 +675,11 @@
       "usesLeverage": false,
       "appliedRiskPct": 0.647,
       "initialRiskEUR": 58.82,
-      "profitEUR": 19.43,
-      "rMultiple": 0.33,
-      "mfeR": 0.492,
+      "profitEUR": 11.78,
+      "rMultiple": 0.2,
+      "mfeR": 0.877,
       "maeR": 0.052,
-      "captureRatio": 0.664,
+      "captureRatio": 0.226,
       "reason": "EOD",
       "trendScore": 5,
       "trendRegime": "STRONG_TREND",
@@ -692,7 +692,6 @@
   ],
   "chart": {
     "dates": [
-      "2026-02-11",
       "2026-02-12",
       "2026-02-13",
       "2026-02-16",
@@ -911,10 +910,10 @@
       "2026-12-10",
       "2026-12-11",
       "2026-12-14",
-      "2026-12-15"
+      "2026-12-15",
+      "2026-12-16"
     ],
     "prices": [
-      1.188962,
       1.187606,
       1.186845,
       1.186746,
@@ -1133,10 +1132,10 @@
       1.089206,
       1.076195,
       1.078493,
-      1.074322
+      1.074322,
+      1.075963
     ],
     "ema50": [
-      1.175275,
       1.175758,
       1.176193,
       1.176607,
@@ -1355,10 +1354,10 @@
       1.108323,
       1.107063,
       1.105943,
-      1.104703
+      1.104703,
+      1.103576
     ],
     "ema200": [
-      1.155386,
       1.155707,
       1.156017,
       1.156323,
@@ -1577,10 +1576,10 @@
       1.136428,
       1.135829,
       1.135258,
-      1.134652
+      1.134652,
+      1.134068
     ],
     "sma50": [
-      1.174227,
       1.174764,
       1.175245,
       1.175646,
@@ -1799,10 +1798,10 @@
       1.109158,
       1.108182,
       1.107243,
-      1.106295
+      1.106295,
+      1.105308
     ],
     "upperBand": [
-      1.203765,
       1.203995,
       1.203357,
       1.20245,
@@ -2021,10 +2020,10 @@
       1.106372,
       1.105576,
       1.104493,
-      1.104094
+      1.104094,
+      1.103158
     ],
     "lowerBand": [
-      1.156575,
       1.158642,
       1.161874,
       1.165206,
@@ -2243,7 +2242,8 @@
       1.079378,
       1.077292,
       1.075976,
-      1.073824
+      1.073824,
+      1.072428
     ]
   }
 }
