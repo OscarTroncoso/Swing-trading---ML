@@ -1,31 +1,31 @@
 {
   "modelVersion": "3.2.0",
   "modelName": "Trend + Structural Risk Engine",
-  "lastUpdate": "2026-12-19 01:31:35 UTC",
+  "lastUpdate": "2026-12-22 03:27:53 UTC",
   "pair": "EUR/USD",
   "accountCurrency": "EUR",
   "liveMode": "V3_2_CURRENT_ONLY",
   "backtestWindow": {
     "start": "2026-01-01",
-    "end": "2026-12-18"
+    "end": "2026-12-21"
   },
   "warmup": {
-    "historyAvailableFrom": "2016-12-19",
+    "historyAvailableFrom": "2016-12-22",
     "preEvaluationHistoryUsedOnlyForIndicators": true
   },
-  "date": "2026-12-18 00:00:00+00:00",
-  "currentPrice": 1.073065,
-  "rsi": 33.99,
-  "sma50": 1.103283,
-  "ema50": 1.101008,
-  "ema200": 1.132802,
-  "ema50Slope": -0.010002,
-  "macdHist": -0.0005096,
-  "atr": 0.0074016,
-  "adx": 51.75,
-  "plusDI": 7.18,
-  "minusDI": 26.31,
-  "rv20": 0.06858,
+  "date": "2026-12-21 00:00:00+00:00",
+  "currentPrice": 1.068057,
+  "rsi": 30.9,
+  "sma50": 1.102235,
+  "ema50": 1.099715,
+  "ema200": 1.132158,
+  "ema50Slope": -0.010118,
+  "macdHist": -0.0005882,
+  "atr": 0.0072974,
+  "adx": 52.13,
+  "plusDI": 6.76,
+  "minusDI": 24.78,
+  "rv20": 0.0695,
   "volatilityRegime": "HIGH",
   "trendScore": 5,
   "trendScoreMax": 5,
@@ -39,49 +39,16 @@
     "ADX": true
   },
   "candidateSignal": "SELL (SHORT)",
-  "signal": "SELL (SHORT)",
-  "signalReason": "ACCEPT",
-  "stopLoss": 1.0905534445676237,
-  "takeProfit": 1.0450835991806937,
+  "signal": "NEUTRAL (WAIT)",
+  "signalReason": "STOP_TOO_WIDE",
+  "stopLoss": null,
+  "takeProfit": null,
   "levelsAreIndicative": true,
   "execution": "Signal at close; final size/SL/TP recalculated at following daily open with signal-bar risk inputs frozen.",
   "positionPlan": {
-    "valid": true,
-    "rejectionReason": null,
-    "equityEUR": 9992.82,
-    "sizingMode": "adaptive_risk",
-    "baseRiskPct": 0.5,
-    "appliedRiskPct": 0.604,
-    "qualityMultiplier": 1.035,
-    "maxLeverage": 1.5,
-    "desiredUnits": 3751.2,
-    "desiredLeverage": 0.375,
-    "leverageCapHit": false,
-    "recommended": {
-      "name": "risk_target",
-      "units": 3000.0,
-      "lots": 0.03,
-      "notionalEUR": 3000.0,
-      "leverage": 0.3,
-      "usesLeverage": false,
-      "riskAtStopEUR": 48.24,
-      "riskAtStopPct": 0.483,
-      "targetGainEUR": 80.18,
-      "rewardRisk": 1.662
-    },
-    "noLeverageAlternative": {
-      "name": "no_leverage",
-      "units": 3000.0,
-      "lots": 0.03,
-      "notionalEUR": 3000.0,
-      "leverage": 0.3,
-      "usesLeverage": false,
-      "riskAtStopEUR": 48.24,
-      "riskAtStopPct": 0.483,
-      "targetGainEUR": 80.18,
-      "rewardRisk": 1.662
-    },
-    "selection": "RISK_TARGET_NO_LEVERAGE",
+    "valid": false,
+    "rejectionReason": "STOP_TOO_WIDE",
+    "equityEUR": 10016.38,
     "trend": {
       "score": 5,
       "maxScore": 5,
@@ -96,15 +63,35 @@
         "ADX": true
       }
     },
-    "stopLoss": 1.0905534445676237,
-    "takeProfit": 1.0450835991806937,
-    "stopDistance": 0.01748840207189617,
-    "stopDistanceATR": 2.362791427949258,
+    "stopLoss": 1.0901463342041442,
+    "takeProfit": 1.032712982125176,
+    "stopDistance": 0.02208975079960318,
+    "stopDistanceATR": 3.027069393286704,
     "stopATRMultiplier": 1.75,
     "stopSource": "STRUCTURE",
     "targetRR": 1.6,
-    "levelsIndicativeUntilNextOpen": true,
-    "mlProbability": null
+    "recommended": {
+      "units": 0.0,
+      "lots": 0.0,
+      "notionalEUR": 0.0,
+      "leverage": 0.0,
+      "usesLeverage": false,
+      "riskAtStopEUR": 0.0,
+      "riskAtStopPct": 0.0,
+      "targetGainEUR": 0.0,
+      "rewardRisk": 0.0
+    },
+    "noLeverageAlternative": {
+      "units": 0.0,
+      "lots": 0.0,
+      "notionalEUR": 0.0,
+      "leverage": 0.0,
+      "usesLeverage": false,
+      "riskAtStopEUR": 0.0,
+      "riskAtStopPct": 0.0,
+      "targetGainEUR": 0.0,
+      "rewardRisk": 0.0
+    }
   },
   "parameters": {
     "initial_capital_eur": 10000.0,
@@ -168,26 +155,26 @@
   "backtest": {
     "accountCurrency": "EUR",
     "initialCapitalEUR": 10000.0,
-    "finalCapitalEUR": 9992.82,
-    "totalReturn": -0.0718,
+    "finalCapitalEUR": 10016.38,
+    "totalReturn": 0.1638,
     "winRate": 43.75,
     "maxDrawdown": 1.223,
-    "profitFactor": 0.9698,
+    "profitFactor": 1.0689,
     "totalTrades": 16,
-    "sharpe": -0.0343,
-    "sortino": -0.0352,
-    "avgTradeEUR": -0.45,
-    "exposurePct": 35.86,
+    "sharpe": 0.1046,
+    "sortino": 0.1082,
+    "avgTradeEUR": 1.02,
+    "exposurePct": 36.11,
     "avgLeverage": 0.502,
     "maxLeverageUsed": 0.81,
     "leveragedTrades": 0,
-    "expectancyR": -0.005,
+    "expectancyR": 0.02,
     "avgMFER": 0.689,
     "avgMAER": 0.5,
     "medianWinnerCaptureRatio": 0.381,
     "stoppedTrades": 2,
     "takeProfitTrades": 1,
-    "timeExitTrades": 12,
+    "timeExitTrades": 13,
     "rejectedTrendSignals": 24,
     "rejectedWideStops": 45,
     "rejectedSize": 0
@@ -661,10 +648,10 @@
     {
       "signalDate": "2026-12-11 00:00:00+00:00",
       "entry": "2026-12-14 00:00:00+00:00",
-      "exit": "2026-12-18 00:00:00+00:00",
+      "exit": "2026-12-21 00:00:00+00:00",
       "side": "SHORT",
       "entryPrice": 1.078547,
-      "exitPrice": 1.073115,
+      "exitPrice": 1.068107,
       "stopLoss": 1.091337,
       "finalStop": 1.091337,
       "takeProfit": 1.058084,
@@ -675,12 +662,12 @@
       "usesLeverage": false,
       "appliedRiskPct": 0.647,
       "initialRiskEUR": 58.82,
-      "profitEUR": 25.31,
-      "rMultiple": 0.43,
+      "profitEUR": 48.88,
+      "rMultiple": 0.831,
       "mfeR": 0.919,
       "maeR": 0.052,
-      "captureRatio": 0.462,
-      "reason": "EOD",
+      "captureRatio": 0.888,
+      "reason": "TIME",
       "trendScore": 5,
       "trendRegime": "STRONG_TREND",
       "volatilityRegime": "HIGH",
@@ -692,7 +679,6 @@
   ],
   "chart": {
     "dates": [
-      "2026-02-16",
       "2026-02-17",
       "2026-02-18",
       "2026-02-19",
@@ -911,10 +897,10 @@
       "2026-12-15",
       "2026-12-16",
       "2026-12-17",
-      "2026-12-18"
+      "2026-12-18",
+      "2026-12-21"
     ],
     "prices": [
-      1.186746,
       1.184988,
       1.185185,
       1.178884,
@@ -1133,10 +1119,10 @@
       1.074322,
       1.075963,
       1.067168,
-      1.073065
+      1.073065,
+      1.068057
     ],
     "ema50": [
-      1.176607,
       1.176936,
       1.177259,
       1.177323,
@@ -1355,10 +1341,10 @@
       1.104703,
       1.103576,
       1.102148,
-      1.101008
+      1.101008,
+      1.099715
     ],
     "ema200": [
-      1.156323,
       1.156608,
       1.156892,
       1.157111,
@@ -1577,10 +1563,10 @@
       1.134652,
       1.134068,
       1.133402,
-      1.132802
+      1.132802,
+      1.132158
     ],
     "sma50": [
-      1.175646,
       1.17606,
       1.176484,
       1.176779,
@@ -1799,10 +1785,10 @@
       1.106295,
       1.105308,
       1.104248,
-      1.103283
+      1.103283,
+      1.102235
     ],
     "upperBand": [
-      1.20245,
       1.201108,
       1.20075,
       1.199259,
@@ -2021,10 +2007,10 @@
       1.104094,
       1.103158,
       1.10345,
-      1.102442
+      1.102442,
+      1.101569
     ],
     "lowerBand": [
-      1.165206,
       1.168656,
       1.170254,
       1.172904,
@@ -2243,7 +2229,8 @@
       1.073824,
       1.072428,
       1.069132,
-      1.06775
+      1.06775,
+      1.065713
     ]
   }
 }
