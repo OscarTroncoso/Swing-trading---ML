@@ -1,9 +1,9 @@
 {
   "window": {
     "start": "2026-01-01",
-    "end": "2026-12-21"
+    "end": "2026-12-22"
   },
-  "historyStart": "2016-12-22",
+  "historyStart": "2016-12-23",
   "rows": 2600,
   "methodology": [
     "2025/prior history warms indicators; P&L starts at requested evaluation date.",
@@ -18,17 +18,17 @@
       "model": "V3.1 benchmark / adaptive risk",
       "accountCurrency": "EUR",
       "initialCapitalEUR": 10000.0,
-      "finalCapitalEUR": 10485.0,
-      "totalReturn": 4.85,
-      "winRate": 66.67,
+      "finalCapitalEUR": 10483.14,
+      "totalReturn": 4.8314,
+      "winRate": 64.52,
       "maxDrawdown": 1.7783,
-      "profitFactor": 2.5419,
-      "totalTrades": 30,
-      "sharpe": 1.6569,
-      "sortino": 2.3049,
-      "avgTradeEUR": 16.17,
-      "exposurePct": 65.08,
-      "avgLeverage": 0.658,
+      "profitFactor": 2.5269,
+      "totalTrades": 31,
+      "sharpe": 1.6474,
+      "sortino": 2.2931,
+      "avgTradeEUR": 15.59,
+      "exposurePct": 65.22,
+      "avgLeverage": 0.652,
       "maxLeverageUsed": 0.885,
       "leveragedTrades": 0,
       "expectancyR": NaN,
@@ -52,10 +52,10 @@
       "maxDrawdown": 1.223,
       "profitFactor": 1.0689,
       "totalTrades": 16,
-      "sharpe": 0.1046,
-      "sortino": 0.1082,
+      "sharpe": 0.1044,
+      "sortino": 0.1078,
       "avgTradeEUR": 1.02,
-      "exposurePct": 36.11,
+      "exposurePct": 35.97,
       "avgLeverage": 0.502,
       "maxLeverageUsed": 0.81,
       "leveragedTrades": 0,
@@ -67,7 +67,7 @@
       "takeProfitTrades": 1.0,
       "timeExitTrades": 13.0,
       "rejectedTrendSignals": 24.0,
-      "rejectedWideStops": 45.0,
+      "rejectedWideStops": 46.0,
       "rejectedSize": 0.0
     },
     {
@@ -80,10 +80,10 @@
       "maxDrawdown": 2.2814,
       "profitFactor": 0.974,
       "totalTrades": 16,
-      "sharpe": -0.0244,
-      "sortino": -0.0224,
+      "sharpe": -0.0243,
+      "sortino": -0.0223,
       "avgTradeEUR": -0.74,
-      "exposurePct": 36.11,
+      "exposurePct": 35.97,
       "avgLeverage": 0.916,
       "maxLeverageUsed": 1.0,
       "leveragedTrades": 0,
@@ -95,7 +95,7 @@
       "takeProfitTrades": 1.0,
       "timeExitTrades": 13.0,
       "rejectedTrendSignals": 24.0,
-      "rejectedWideStops": 45.0,
+      "rejectedWideStops": 46.0,
       "rejectedSize": 0.0
     }
   ],
@@ -1137,11 +1137,29 @@
       "appliedRiskPct": 0.625,
       "profitEUR": 58.65,
       "reason": "TIME"
+    },
+    {
+      "signalDate": "2026-12-21 00:00:00+00:00",
+      "entry": "2026-12-22 00:00:00+00:00",
+      "exit": "2026-12-22 00:00:00+00:00",
+      "side": "SHORT",
+      "entryPrice": 1.070316,
+      "exitPrice": 1.070714,
+      "stopLoss": 1.081262,
+      "takeProfit": 1.054261,
+      "units": 5000.0,
+      "lots": 0.05,
+      "notionalEUR": 5000.0,
+      "leverage": 0.477,
+      "usesLeverage": false,
+      "appliedRiskPct": 0.576,
+      "profitEUR": -1.86,
+      "reason": "EOD"
     }
   ],
   "rejections": {
     "trend": 24,
-    "wide_stop": 45,
+    "wide_stop": 46,
     "size": 0
   }
 }
